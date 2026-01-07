@@ -1,0 +1,6 @@
+export { default as AppLoadingSkeleton } from './common/AppLoadingSkeleton'
+export { default as PageSkeleton } from './common/PageSkeleton'
+export { default as LoginSkeleton } from './auth/LoginSkeleton'
+export { default as OtpSkeleton } from './auth/OtpSkeleton'
+export { default as DashboardSkeleton } from './dashboard/DashboardSkeleton'
+export { default as NewOrderSkeleton } from './orders/NewOrderSkeleton'
